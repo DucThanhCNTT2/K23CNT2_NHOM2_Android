@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:stretchColumns="1"
+    tools:context=".table1">
+
+    <TableRow>
+        <TextView
+            android:layout_height="wrap_content"
+            android:text="Tên đăng nhập" />
+        <EditText
+            android:id="@+id/username"
+            android:layout_height="wrap_content"
+            android:hint="Nhập tên" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_height="wrap_content"
+            android:text="Mật khẩu" />
+        <EditText
+            android:id="@+id/password"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword"
+            android:hint="Nhập mật khẩu" />
+    </TableRow>
+
+    <TableRow>
+        <CheckBox
+            android:id="@+id/rememberMe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:text="Ghi nhớ mật khẩu" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:id="@+id/forgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:gravity="end"
+            android:text="Quên mật khẩu?"
+            android:textColor="@android:color/holo_blue_light" />
+    </TableRow>
+
+    <TableRow>
+        <Button
+            android:id="@+id/loginButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:layout_marginTop="16dp"
+            android:text="Đăng nhập" />
+    </TableRow>
+
+</TableLayout>
